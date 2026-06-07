@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Перекупыч | Контакты в Санкт-Петербурге</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo"><i class="fas fa-car-side"></i><span>Перекупыч</span></div>
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="actions.html">Акции</a></li>
+          <li><a href="reviews.html">Отзывы</a></li>
+          <li><a href="calculator.html">Кредит</a></li>
+          <li><a href="contacts.html" class="active">Контакты</a></li>
+        </ul>
+      </nav>
+      <a href="contacts.html" class="btn-outline">Оставить заявку</a>
+      <button class="burger-menu" id="burgerBtn"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="form-section" style="padding: 100px 0;">
+      <div class="container form-container">
+        <div class="form-info">
+          <h2>Свяжитесь <span class="accent-text">с нами</span></h2>
+          <p>Запишитесь на тест-драйв, закажите обратный звонок или просто задайте вопрос. Наши менеджеры ответят в течение 15 минут.</p>
+          <ul class="contact-list" style="margin: 30px 0; list-style: none;">
+            <li style="margin: 15px 0;"><i class="fas fa-map-marker-alt accent-text"></i> <strong>Адрес:</strong> Санкт-Петербург, Невский проспект, 88</li>
+            <li style="margin: 15px 0;"><i class="fas fa-phone-alt accent-text"></i> <strong>Телефон:</strong> +7 (812) 999-88-77</li>
+            <li style="margin: 15px 0;"><i class="fas fa-envelope accent-text"></i> <strong>Email:</strong> info@perekupych.ru</li>
+            <li style="margin: 15px 0;"><i class="fas fa-clock accent-text"></i> <strong>Режим работы:</strong> Ежедневно с 9:00 до 21:00</li>
+          </ul>
+        </div>
+        <form class="glass-form" id="leadForm">
+          <h3>Оставить заявку</h3>
+          <div class="form-group">
+            <input type="text" id="userName" placeholder="Ваше имя *" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" id="userPhone" placeholder="Телефон *" required>
+          </div>
+          <div class="form-group">
+            <select id="carSelect">
+              <option value="">Выберите автомобиль</option>
+              <option>BMW X5 M50i</option>
+              <option>Mercedes GLE 450</option>
+              <option>Audi Q7 55 TFSI</option>
+              <option>Porsche Cayenne S</option>
+              <option>Porsche 911 Turbo S</option>
+              <option>Ferrari Roma</option>
+              <option>Другая модель</option>
+            </select>
+          </div>
+          <div class="form-buttons">
+            <button type="submit" class="btn-primary" id="testDriveBtn">Записаться на тест-драйв</button>
+            <button type="button" class="btn-secondary" id="callbackBtn">Заказать звонок</button>
+          </div>
+          <div class="form-message" id="formMessage"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Карта -->
+    <section class="container" style="margin-bottom: 80px;">
+      <div class="glass-card" style="padding: 20px;">
+        <h3 class="accent-text" style="margin-bottom: 20px;">Мы на карте</h3>
+        <div id="yandex-map" style="height: 400px; border-radius: 20px; overflow: hidden;"></div>
+        <p style="margin-top: 15px; text-align: center;">📍 Санкт-Петербург, Невский проспект, 88 (м. Невский проспект)</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col"><div class="logo"><i class="fas fa-car-side"></i> Перекупыч</div><p>Премиальный автодилер в Санкт-Петербурге.</p></div>
+      <div class="footer-col"><h4>Контакты</h4><p><i class="fas fa-phone"></i> +7 (812) 999-88-77</p><p><i class="fas fa-envelope"></i> info@perekupych.ru</p><p><i class="fas fa-map-pin"></i> Санкт-Петербург, Невский пр., 88</p></div>
+      <div class="footer-col"><h4>Навигация</h4><ul><li><a href="catalog.html">Каталог</a></li><li><a href="actions.html">Акции</a></li><li><a href="calculator.html">Кредит</a></li><li><a href="reviews.html">Отзывы</a></li></ul></div>
+      <div class="footer-col"><h4>Мы на карте</h4><div id="footer-map-contacts" class="map-placeholder" style="cursor: pointer;"><i class="fas fa-map-marked-alt"></i> Открыть карту<div class="mini-map">📍 Невский пр., 88, СПб</div></div></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 «Перекупыч» — Автомобили премиум-класса в Санкт-Петербурге.</p></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="https://api-maps.yandex.ru/2.1/?apikey=ваш-ключ&lang=ru_RU"></script>
+  <script>
+    // Яндекс карта на странице контактов
+    if (typeof ymaps !== 'undefined') {
+      ymaps.ready(function() {
+        var map = new ymaps.Map('yandex-map', {
+          center: [59.9343, 30.3351],
+          zoom: 16,
+          controls: ['zoomControl', 'fullscreenControl']
+        });
+        var placemark = new ymaps.Placemark([59.9343, 30.3351], {
+          hintContent: 'Перекупыч',
+          balloonContent: '<strong>Автосалон «Перекупыч»</strong><br>Невский проспект, 88<br>+7 (812) 999-88-77'
+        }, {
+          preset: 'islands#redIcon'
+        });
+        map.geoObjects.add(placemark);
+      });
+    }
+    
+    // Функция для открытия карты из футера
+    function openMap() {
+      const mapContainers = document.querySelectorAll('[id^="footer-map"]');
+      mapContainers.forEach(container => {
+        container.addEventListener('click', () => {
+          window.open('https://yandex.ru/maps/?text=Санкт-Петербург, Невский проспект, 88', '_blank');
+        });
+      });
+    }
+    setTimeout(openMap, 100);
+  </script>
+</body>
+</html>

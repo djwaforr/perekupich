@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Автомобили с пробегом премиум-класса в Санкт-Петербурге. Широкий выбор, кредит 0.1%, trade-in, тест-драйв.">
+  <title>Перекупыч | Премиальные авто с пробегом в СПб</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header-container">
+      <div class="logo">
+        <i class="fas fa-car-side"></i>
+        <span>Перекупыч</span>
+      </div>
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="actions.html">Акции</a></li>
+          <li><a href="reviews.html">Отзывы</a></li>
+          <li><a href="calculator.html">Кредит</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a href="contacts.html" class="btn-outline">Оставить заявку</a>
+      <button class="burger-menu" id="burgerBtn" aria-label="Меню">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">Автомобили с пробегом<br><span class="accent-text">премиум-класса</span></h1>
+        <p class="hero-subtitle">Только проверенные автомобили в Санкт-Петербурге, полная юридическая чистота, максимальный комфорт выбора</p>
+        <div class="hero-buttons">
+          <a href="catalog.html" class="btn-primary">Каталог</a>
+          <a href="contacts.html" class="btn-secondary">Тест-драйв</a>
+        </div>
+      </div>
+      <div class="hero-scroll-hint"><i class="fas fa-chevron-down"></i></div>
+    </section>
+
+    <section class="container" style="margin: 60px auto;">
+      <h2 class="section-title">Популярные <span class="accent-text">модели</span></h2>
+      <div class="catalog-grid mini-grid" id="featuredCars"></div>
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="catalog.html" class="btn-primary">Смотреть весь каталог →</a>
+      </div>
+    </section>
+
+    <section class="actions">
+      <div class="container">
+        <h2 class="section-title">Специальные <span class="accent-text">предложения</span></h2>
+        <div class="actions-grid">
+          <div class="action-card"><i class="fas fa-percent"></i><h3>Скидка до 15%</h3><p>На автомобили 2022-2023 гг.</p></div>
+          <div class="action-card"><i class="fas fa-exchange-alt"></i><h3>Trade-in</h3><p>Оценка за 1 час + доп. выгода</p></div>
+          <div class="action-card"><i class="fas fa-chart-line"></i><h3>Кредит 0.1%</h3><p>На любой автомобиль из каталога</p></div>
+          <div class="action-card"><i class="fas fa-gift"></i><h3>Подарки</h3><p>КАСКО, шины, сертификат 50 000 ₽</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo"><i class="fas fa-car-side"></i> Перекупыч</div>
+        <p>Премиальный автодилер в Санкт-Петербурге с безупречной репутацией.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <p><i class="fas fa-phone"></i> +7 (812) 999-88-77</p>
+        <p><i class="fas fa-envelope"></i> info@perekupych.ru</p>
+        <p><i class="fas fa-map-pin"></i> Санкт-Петербург, Невский проспект, 88</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="actions.html">Акции</a></li>
+          <li><a href="calculator.html">Кредитный калькулятор</a></li>
+          <li><a href="reviews.html">Отзывы</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Мы на карте</h4>
+        <div id="footer-map" class="map-placeholder" style="cursor: pointer;">
+          <i class="fas fa-map-marked-alt"></i> Открыть карту
+          <div class="mini-map">📍 Невский проспект, 88, СПб</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 «Перекупыч» — Автомобили премиум-класса с пробегом в Санкт-Петербурге.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    const featuredCars = [
+      { id: 1, brand: 'BMW', model: 'X5 M50i', year: 2021, mileage: 28500, trans: 'Автомат', body: 'Внедорожник', price: 7900000, img: 'https://avatars.mds.yandex.net/get-autoru-vos/2184575/3e042a2a6372668b78011cd779f060ef/1200x900', slug: 'bmw-x5' },
+      { id: 2, brand: 'Mercedes', model: 'GLE 450', year: 2022, mileage: 17400, trans: 'Автомат', body: 'Внедорожник', price: 8900000, img: 'https://avatars.mds.yandex.net/get-autoru-vos/18105905/2959dd5cc6ffc739a11b0207aa8a23a2/1200x900', slug: 'mercedes-gle' },
+      { id: 4, brand: 'Porsche', model: 'Cayenne S', year: 2022, mileage: 12100, trans: 'Автомат', body: 'Внедорожник', price: 12800000, img: 'https://avatars.mds.yandex.net/get-autoru-vos/16153624/611e6f0621668c8eb131273127c12e19/1200x900', slug: 'porsche-cayenne' },
+      { id: 12, brand: 'Porsche', model: '911 Turbo S', year: 2023, mileage: 5200, trans: 'Робот', body: 'Спорткар', price: 18900000, img: 'https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?w=400&auto=format', slug: 'porsche-911' }
+    ];
+    
+    const container = document.getElementById('featuredCars');
+    if (container) {
+      featuredCars.forEach(car => {
+        container.innerHTML += `
+          <div class="car-card">
+            <img class="car-img" src="${car.img}" alt="${car.brand} ${car.model}">
+            <div class="car-title">${car.brand} ${car.model}</div>
+            <div class="car-details">
+              <span>${car.year} г.</span>
+              <span>${car.mileage.toLocaleString()} км</span>
+              <span>${car.trans}</span>
+            </div>
+            <div class="car-price">${car.price.toLocaleString()} ₽</div>
+            <a href="car-${car.slug}.html" class="btn-detail">Подробнее</a>
+          </div>
+        `;
+      });
+    }
+  </script>
+</body>
+</html>

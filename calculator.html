@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Перекупыч | Кредитный калькулятор 0.1% в СПб</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo"><i class="fas fa-car-side"></i><span>Перекупыч</span></div>
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="actions.html">Акции</a></li>
+          <li><a href="reviews.html">Отзывы</a></li>
+          <li><a href="calculator.html" class="active">Кредит</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a href="contacts.html" class="btn-outline">Оставить заявку</a>
+      <button class="burger-menu" id="burgerBtn"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="calculator-section container" style="margin: 100px auto;">
+      <div class="glass-card calculator-card">
+        <h1 class="section-title">Кредитный <span class="accent-text">калькулятор</span></h1>
+        <p style="text-align: center; margin-bottom: 30px;">Ставка всего <strong class="accent-text">0.1% годовых</strong> на весь срок кредита</p>
+        <div class="calc-form">
+          <div class="calc-field">
+            <label>Стоимость автомобиля, ₽</label>
+            <input type="number" id="carPrice" value="6500000" step="500000">
+            <input type="range" id="priceRangeCalc" min="2000000" max="35000000" step="500000" value="6500000">
+          </div>
+          <div class="calc-field">
+            <label>Первоначальный взнос, ₽</label>
+            <input type="number" id="initialPay" value="1500000" step="100000">
+            <input type="range" id="initialRange" min="0" max="20000000" step="100000" value="1500000">
+          </div>
+          <div class="calc-field">
+            <label>Срок кредита (месяцев)</label>
+            <select id="loanTerm">
+              <option value="12">12 месяцев</option>
+              <option value="24">24 месяца</option>
+              <option value="36" selected>36 месяцев</option>
+              <option value="48">48 месяцев</option>
+              <option value="60">60 месяцев</option>
+            </select>
+          </div>
+          <div class="calc-result">
+            <p>Сумма кредита: <span id="loanAmount">0</span> ₽</p>
+            <p>Ежемесячный платёж: <span id="monthlyPayment">0</span> ₽</p>
+            <small>Расчёт является предварительным. Точные условия после одобрения заявки.</small>
+          </div>
+          <a href="contacts.html" class="btn-primary" style="display: block; text-align: center; margin-top: 30px;">Оставить заявку на кредит</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col"><div class="logo"><i class="fas fa-car-side"></i> Перекупыч</div><p>Премиальный автодилер в Санкт-Петербурге.</p></div>
+      <div class="footer-col"><h4>Контакты</h4><p><i class="fas fa-phone"></i> +7 (812) 999-88-77</p><p><i class="fas fa-envelope"></i> info@perekupych.ru</p><p><i class="fas fa-map-pin"></i> Санкт-Петербург, Невский пр., 88</p></div>
+      <div class="footer-col"><h4>Навигация</h4><ul><li><a href="catalog.html">Каталог</a></li><li><a href="actions.html">Акции</a></li><li><a href="calculator.html">Кредит</a></li><li><a href="reviews.html">Отзывы</a></li></ul></div>
+      <div class="footer-col"><h4>Мы на карте</h4><div id="footer-map-calc" class="map-placeholder" style="cursor: pointer;"><i class="fas fa-map-marked-alt"></i> Открыть карту<div class="mini-map">📍 Невский пр., 88, СПб</div></div></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 «Перекупыч» — Автомобили премиум-класса в Санкт-Петербурге.</p></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

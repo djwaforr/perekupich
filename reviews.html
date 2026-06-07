@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Перекупыч | Отзывы клиентов в СПб</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo"><i class="fas fa-car-side"></i><span>Перекупыч</span></div>
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="actions.html">Акции</a></li>
+          <li><a href="reviews.html" class="active">Отзывы</a></li>
+          <li><a href="calculator.html">Кредит</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a href="contacts.html" class="btn-outline">Оставить заявку</a>
+      <button class="burger-menu" id="burgerBtn"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section style="padding: 80px 0;">
+      <div class="container">
+        <h1 class="section-title" style="text-align: center; margin-bottom: 50px;">Что говорят <span class="accent-text">наши клиенты</span></h1>
+        <div class="reviews-grid" id="allReviews" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 30px;"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col"><div class="logo"><i class="fas fa-car-side"></i> Перекупыч</div><p>Премиальный автодилер в Санкт-Петербурге.</p></div>
+      <div class="footer-col"><h4>Контакты</h4><p><i class="fas fa-phone"></i> +7 (812) 999-88-77</p><p><i class="fas fa-envelope"></i> info@perekupych.ru</p><p><i class="fas fa-map-pin"></i> Санкт-Петербург, Невский пр., 88</p></div>
+      <div class="footer-col"><h4>Навигация</h4><ul><li><a href="catalog.html">Каталог</a></li><li><a href="actions.html">Акции</a></li><li><a href="calculator.html">Кредит</a></li><li><a href="reviews.html">Отзывы</a></li></ul></div>
+      <div class="footer-col"><h4>Мы на карте</h4><div id="footer-map-reviews" class="map-placeholder" style="cursor: pointer;"><i class="fas fa-map-marked-alt"></i> Открыть карту<div class="mini-map">📍 Невский пр., 88, СПб</div></div></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 «Перекупыч» — Автомобили премиум-класса в Санкт-Петербурге.</p></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    const reviewsList = [
+      { name: 'Артем С.', rating: 5, text: 'Огромный выбор машин, оформили кредит 0.1%, за руль сел через день! Благодарю команду Перекупыч!', car: 'BMW X5 M50i' },
+      { name: 'Виктория П.', rating: 5, text: 'Сделали трейд-ин быстро, доплатил и уехал на Cayenne. Спасибо за профессионализм!', car: 'Porsche Cayenne S' },
+      { name: 'Дмитрий К.', rating: 4, text: 'Профессиональный подход, тест-драйв организовали на высшем уровне. Рекомендую!', car: 'Mercedes GLE 450' },
+      { name: 'Алексей М.', rating: 5, text: 'Лучший дилерский центр премиум авто, всё понравилось, сервис на высоте!', car: 'Audi RS6 Avant' },
+      { name: 'Екатерина Д.', rating: 5, text: 'Очень довольна покупкой! Отдельное спасибо за подарки и оперативное оформление.', car: 'Lexus LX 570' },
+      { name: 'Игорь В.', rating: 5, text: 'Кредит 0.1% — это реально! Оформили быстро, без лишних справок.', car: 'Porsche 911 Turbo S' },
+      { name: 'Михаил Н.', rating: 5, text: 'Приобрёл Ferrari Roma — машина в идеальном состоянии, спасибо за подбор!', car: 'Ferrari Roma' }
+    ];
+    
+    const container = document.getElementById('allReviews');
+    if (container) {
+      reviewsList.forEach(rev => {
+        const stars = '★'.repeat(rev.rating) + '☆'.repeat(5 - rev.rating);
+        container.innerHTML += `
+          <div class="review-card" style="padding: 30px;">
+            <div class="stars">${stars.split('').map(s => s === '★' ? '<i class="fas fa-star"></i>' : '<i class="far fa-star"></i>').join('')}</div>
+            <h3 style="margin: 15px 0 10px;">${rev.name}</h3>
+            <p style="font-size: 1rem; line-height: 1.6;">${rev.text}</p>
+            <div style="margin-top: 20px;"><i class="fas fa-car" style="color: #ff7a00;"></i> ${rev.car}</div>
+          </div>
+        `;
+      });
+    }
+  </script>
+</body>
+</html>

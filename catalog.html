@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Перекупыч | Каталог автомобилей в СПб</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo"><i class="fas fa-car-side"></i><span>Перекупыч</span></div>
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html" class="active">Каталог</a></li>
+          <li><a href="actions.html">Акции</a></li>
+          <li><a href="reviews.html">Отзывы</a></li>
+          <li><a href="calculator.html">Кредит</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a href="contacts.html" class="btn-outline">Оставить заявку</a>
+      <button class="burger-menu" id="burgerBtn"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="filter-section container">
+      <div class="filter-header">
+        <h2 class="section-title">Наш <span class="accent-text">каталог</span></h2>
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" id="searchInput" placeholder="Поиск по марке или модели...">
+        </div>
+      </div>
+      <div class="filter-grid">
+        <div class="filter-group">
+          <label>Марка</label>
+          <select id="brandFilter">
+            <option value="all">Все</option>
+            <option value="BMW">BMW</option>
+            <option value="Mercedes">Mercedes</option>
+            <option value="Audi">Audi</option>
+            <option value="Porsche">Porsche</option>
+            <option value="Lexus">Lexus</option>
+            <option value="Ferrari">Ferrari</option>
+            <option value="Lamborghini">Lamborghini</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Тип кузова</label>
+          <select id="bodyFilter">
+            <option value="all">Все</option>
+            <option value="Седан">Седан</option>
+            <option value="Спорткар">Спорткар</option>
+            <option value="Купе">Купе</option>
+            <option value="Внедорожник">Внедорожник</option>
+            <option value="Универсал">Универсал</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Коробка</label>
+          <select id="transFilter">
+            <option value="all">Все</option>
+            <option value="Автомат">Автомат</option>
+            <option value="Робот">Робот</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Цена, ₽</label>
+          <input type="range" id="priceSlider" min="2000000" max="35000000" step="500000" value="35000000">
+          <span id="priceValue">до 35 000 000 ₽</span>
+        </div>
+        <div class="filter-group">
+          <label>Пробег, км</label>
+          <input type="range" id="mileageSlider" min="0" max="150000" step="5000" value="150000">
+          <span id="mileageValue">до 150 000 км</span>
+        </div>
+        <button class="btn-reset" id="resetFilters"><i class="fas fa-undo-alt"></i> Сбросить</button>
+      </div>
+    </section>
+
+    <section class="catalog-grid container" id="carsContainer"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo"><i class="fas fa-car-side"></i> Перекупыч</div>
+        <p>Премиальный автодилер в Санкт-Петербурге.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <p><i class="fas fa-phone"></i> +7 (812) 999-88-77</p>
+        <p><i class="fas fa-envelope"></i> info@perekupych.ru</p>
+        <p><i class="fas fa-map-pin"></i> Санкт-Петербург, Невский пр., 88</p>
+      </div>
+      <div class="footer-col">
+        <h4>Навигация</h4>
+        <ul>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="actions.html">Акции</a></li>
+          <li><a href="calculator.html">Кредит</a></li>
+          <li><a href="reviews.html">Отзывы</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Мы на карте</h4>
+        <div id="footer-map-catalog" class="map-placeholder" style="cursor: pointer;">
+          <i class="fas fa-map-marked-alt"></i> Открыть карту
+          <div class="mini-map">📍 Невский проспект, 88, СПб</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 «Перекупыч» — Автомобили премиум-класса в Санкт-Петербурге.</p></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
